@@ -1,0 +1,38 @@
+# Example assumptions for the synthetic fixture company (SAMPLECO).
+#
+# Every number in this file is an illustrative placeholder, not market data.
+# Replace the [market] and [terminal] values with your own sources before
+# valuing a real company.
+
+[market]
+share_price = 22.00            # current share price, in USD
+risk_free_rate = 0.04          # e.g. a long-dated government bond yield
+equity_risk_premium = 0.05     # expected market return over the risk-free rate
+beta = 1.10                    # equity beta
+pre_tax_cost_of_debt = 0.055   # yield on the company's debt
+
+[terminal]
+growth = 0.025                 # perpetual growth rate after the projection
+exit_multiple = 9.0            # EV/EBITDA applied to the final projected year
+
+# Everything below is optional. Operating ratios left out are derived from the
+# last three fiscal years of filings. A single number applies to every
+# projection year; a list gives one value per year.
+
+[operating]
+projection_years = 5
+revenue_growth = [0.09, 0.08, 0.07, 0.06, 0.05]
+# ebit_margin = 0.165
+# tax_rate = 0.21
+# da_pct_revenue = 0.04
+# capex_pct_revenue = 0.05
+# nwc_pct_revenue = 0.056
+
+[model]
+mid_year = false
+# wacc = 0.09                  # set WACC directly and skip the CAPM build
+
+# [balance]                    # override amounts read from the latest balance sheet
+# shares_outstanding = 100000000
+# total_debt = 200000000
+# cash_and_investments = 200000000

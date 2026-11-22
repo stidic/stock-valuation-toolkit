@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local EDGAR response cache and generated reports
+.edgar_cache/
+reports/
+*.report.html
+*.report.md
+
+# Local environment files
+.env
+.DS_Store

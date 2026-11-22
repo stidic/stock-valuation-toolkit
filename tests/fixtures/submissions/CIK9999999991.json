@@ -1,0 +1,49 @@
+{
+ "cik": "9999999991",
+ "entityType": "operating",
+ "sic": "9995",
+ "sicDescription": "Non-Operating Establishments (synthetic fixture)",
+ "name": "Sample Co (synthetic test fixture)",
+ "tickers": [
+  "SAMPLECO"
+ ],
+ "exchanges": [
+  ""
+ ],
+ "fiscalYearEnd": "1231",
+ "filings": {
+  "recent": {
+   "accessionNumber": [
+    "9999999991-26-000015",
+    "9999999991-26-000010",
+    "9999999991-25-000010",
+    "9999999991-24-000010"
+   ],
+   "filingDate": [
+    "2026-04-28",
+    "2026-02-20",
+    "2025-02-20",
+    "2024-02-20"
+   ],
+   "reportDate": [
+    "2026-04-28",
+    "2025-12-31",
+    "2024-12-31",
+    "2023-12-31"
+   ],
+   "form": [
+    "8-K",
+    "10-K",
+    "10-K",
+    "10-K"
+   ],
+   "primaryDocument": [
+    "sampleco-8k.htm",
+    "sampleco-20251231.htm",
+    "sampleco-20241231.htm",
+    "sampleco-20231231.htm"
+   ]
+  },
+  "files": []
+ }
+}

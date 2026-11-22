@@ -1,0 +1,20 @@
+# The same example as assumptions.toml, in YAML (needs the "yaml" extra).
+# Every number is an illustrative placeholder, not market data.
+
+market:
+  share_price: 22.00
+  risk_free_rate: 0.04
+  equity_risk_premium: 0.05
+  beta: 1.10
+  pre_tax_cost_of_debt: 0.055
+
+terminal:
+  growth: 0.025
+  exit_multiple: 9.0
+
+operating:
+  projection_years: 5
+  revenue_growth: [0.09, 0.08, 0.07, 0.06, 0.05]
+
+model:
+  mid_year: false

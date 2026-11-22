@@ -1,0 +1,218 @@
+{
+ "cik": 9999999992,
+ "entityName": "Peer One Corp (synthetic test fixture)",
+ "facts": {
+  "dei": {
+   "EntityCommonStockSharesOutstanding": {
+    "label": "EntityCommonStockSharesOutstanding",
+    "description": "Synthetic fixture data for EntityCommonStockSharesOutstanding. Not a real filing.",
+    "units": {
+     "shares": [
+      {
+       "end": "2026-02-13",
+       "val": 150000000,
+       "accn": "9999999992-26-000010",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   }
+  },
+  "us-gaap": {
+   "Revenues": {
+    "label": "Revenues",
+    "description": "Synthetic fixture data for Revenues. Not a real filing.",
+    "units": {
+     "USD": [
+      {
+       "start": "2024-01-01",
+       "end": "2024-12-31",
+       "val": 1850000000,
+       "accn": "9999999992-26-000010",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      },
+      {
+       "start": "2025-01-01",
+       "end": "2025-12-31",
+       "val": 2000000000,
+       "accn": "9999999992-26-000010",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   },
+   "OperatingIncomeLoss": {
+    "label": "OperatingIncomeLoss",
+    "description": "Synthetic fixture data for OperatingIncomeLoss. Not a real filing.",
+    "units": {
+     "USD": [
+      {
+       "start": "2024-01-01",
+       "end": "2024-12-31",
+       "val": 270000000,
+       "accn": "9999999992-26-000010",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      },
+      {
+       "start": "2025-01-01",
+       "end": "2025-12-31",
+       "val": 300000000,
+       "accn": "9999999992-26-000010",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   },
+   "Depreciation": {
+    "label": "Depreciation",
+    "description": "Synthetic fixture data for Depreciation. Not a real filing.",
+    "units": {
+     "USD": [
+      {
+       "start": "2024-01-01",
+       "end": "2024-12-31",
+       "val": 46000000,
+       "accn": "9999999992-26-000010",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      },
+      {
+       "start": "2025-01-01",
+       "end": "2025-12-31",
+       "val": 50000000,
+       "accn": "9999999992-26-000010",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   },
+   "AmortizationOfIntangibleAssets": {
+    "label": "AmortizationOfIntangibleAssets",
+    "description": "Synthetic fixture data for AmortizationOfIntangibleAssets. Not a real filing.",
+    "units": {
+     "USD": [
+      {
+       "start": "2024-01-01",
+       "end": "2024-12-31",
+       "val": 20000000,
+       "accn": "9999999992-26-000010",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      },
+      {
+       "start": "2025-01-01",
+       "end": "2025-12-31",
+       "val": 20000000,
+       "accn": "9999999992-26-000010",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   },
+   "NetIncomeLoss": {
+    "label": "NetIncomeLoss",
+    "description": "Synthetic fixture data for NetIncomeLoss. Not a real filing.",
+    "units": {
+     "USD": [
+      {
+       "start": "2024-01-01",
+       "end": "2024-12-31",
+       "val": 188000000,
+       "accn": "9999999992-26-000010",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      },
+      {
+       "start": "2025-01-01",
+       "end": "2025-12-31",
+       "val": 210000000,
+       "accn": "9999999992-26-000010",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   },
+   "CashAndCashEquivalentsAtCarryingValue": {
+    "label": "CashAndCashEquivalentsAtCarryingValue",
+    "description": "Synthetic fixture data for CashAndCashEquivalentsAtCarryingValue. Not a real filing.",
+    "units": {
+     "USD": [
+      {
+       "end": "2025-12-31",
+       "val": 250000000,
+       "accn": "9999999992-26-000010",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   },
+   "LongTermDebt": {
+    "label": "LongTermDebt",
+    "description": "Synthetic fixture data for LongTermDebt. Not a real filing.",
+    "units": {
+     "USD": [
+      {
+       "end": "2025-12-31",
+       "val": 400000000,
+       "accn": "9999999992-26-000010",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   },
+   "LongTermDebtCurrent": {
+    "label": "LongTermDebtCurrent",
+    "description": "Synthetic fixture data for LongTermDebtCurrent. Not a real filing.",
+    "units": {
+     "USD": [
+      {
+       "end": "2025-12-31",
+       "val": 50000000,
+       "accn": "9999999992-26-000010",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

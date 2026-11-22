@@ -1,0 +1,39 @@
+{
+ "cik": "9999999992",
+ "entityType": "operating",
+ "sic": "9995",
+ "sicDescription": "Non-Operating Establishments (synthetic fixture)",
+ "name": "Peer One Corp (synthetic test fixture)",
+ "tickers": [
+  "PEERONE"
+ ],
+ "exchanges": [
+  ""
+ ],
+ "fiscalYearEnd": "1231",
+ "filings": {
+  "recent": {
+   "accessionNumber": [
+    "9999999992-26-000015",
+    "9999999992-26-000010"
+   ],
+   "filingDate": [
+    "2026-04-28",
+    "2026-02-20"
+   ],
+   "reportDate": [
+    "2026-04-28",
+    "2025-12-31"
+   ],
+   "form": [
+    "8-K",
+    "10-K"
+   ],
+   "primaryDocument": [
+    "peerone-8k.htm",
+    "peerone-20251231.htm"
+   ]
+  },
+  "files": []
+ }
+}

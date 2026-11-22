@@ -1,0 +1,6 @@
+# Peer list for the synthetic fixture. Prices are made up.
+# Columns: ticker, price, and optionally shares (overrides the filed share count).
+ticker,price
+PEERONE,30.00
+PEERTWO,22.00
+PEERTHREE,18.00

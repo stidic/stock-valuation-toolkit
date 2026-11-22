@@ -1,0 +1,22 @@
+{
+ "0": {
+  "cik_str": 9999999991,
+  "ticker": "SAMPLECO",
+  "title": "Sample Co (synthetic test fixture)"
+ },
+ "1": {
+  "cik_str": 9999999992,
+  "ticker": "PEERONE",
+  "title": "Peer One Corp (synthetic test fixture)"
+ },
+ "2": {
+  "cik_str": 9999999993,
+  "ticker": "PEERTWO",
+  "title": "Peer Two Inc (synthetic test fixture)"
+ },
+ "3": {
+  "cik_str": 9999999994,
+  "ticker": "PEERTHREE",
+  "title": "Peer Three Ltd (synthetic test fixture)"
+ }
+}

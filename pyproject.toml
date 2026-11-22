@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "stock-valuation-toolkit"
+version = "0.1.0"
+description = "Free, open source stock valuation from SEC filings: normalized statements, DCF, sensitivity tables, and trading comps."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Stiles Dichter" }]
+keywords = ["edgar", "sec", "xbrl", "valuation", "dcf", "finance"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = ["requests>=2.31"]
+
+[project.optional-dependencies]
+yaml = ["pyyaml>=6.0"]
+dev = ["pytest>=8.0", "responses>=0.25", "ruff>=0.6", "pyyaml>=6.0"]
+
+[project.scripts]
+stock-val = "stock_valuation.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/stock_valuation"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "C4", "RUF"]
